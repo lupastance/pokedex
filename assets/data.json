@@ -1,0 +1,253 @@
+[
+    {
+        "id": 1,
+        "nombre": "Bulbasaur",
+        "tipo": [
+            "Planta",
+            "Veneno"
+        ],
+        "region": "Kanto",
+        "habilidades": [
+            "Espesura",
+            "Clorofila"
+        ],
+        "evoluciona_a": "Ivysaur",
+        "altura_m": 0.7,
+        "peso_kg": 6.9,
+        "descripcion": "Bulbasaur lleva una semilla en su espalda desde que nace. La semilla crece a medida que lo hace el Pokémon."
+    },
+    {
+        "id": 4,
+        "nombre": "Charmander",
+        "tipo": [
+            "Fuego"
+        ],
+        "region": "Kanto",
+        "habilidades": [
+            "Mar Llamas",
+            "Poder Solar"
+        ],
+        "evoluciona_a": "Charmeleon",
+        "altura_m": 0.6,
+        "peso_kg": 8.5,
+        "descripcion": "La llama en su cola indica su salud y estado emocional. Si se apaga, su vida corre peligro."
+    },
+    {
+        "id": 7,
+        "nombre": "Squirtle",
+        "tipo": [
+            "Agua"
+        ],
+        "region": "Kanto",
+        "habilidades": [
+            "Torrente",
+            "Cura Lluvia"
+        ],
+        "evoluciona_a": "Wartortle",
+        "altura_m": 0.5,
+        "peso_kg": 9.0,
+        "descripcion": "Cuando retrae su largo cuello en el caparazón, dispara agua a una presión increíble."
+    },
+    {
+        "id": 25,
+        "nombre": "Pikachu",
+        "tipo": [
+            "Eléctrico"
+        ],
+        "region": "Kanto",
+        "habilidades": [
+            "Electricidad Estática",
+            "Pararrayos"
+        ],
+        "evoluciona_a": "Raichu",
+        "altura_m": 0.4,
+        "peso_kg": 6.0,
+        "descripcion": "Cuando Pikachu se encuentra con algo nuevo, lo golpea con una descarga eléctrica."
+    },
+    {
+        "id": 39,
+        "nombre": "Jigglypuff",
+        "tipo": [
+            "Normal",
+            "Hada"
+        ],
+        "region": "Kanto",
+        "habilidades": [
+            "Gran Encanto",
+            "Tenacidad"
+        ],
+        "evoluciona_a": "Wigglytuff",
+        "altura_m": 0.5,
+        "peso_kg": 5.5,
+        "descripcion": "Su canto arrulla a cualquiera que lo escuche. Ajusta el tono según el sueño del oponente."
+    },
+    {
+        "id": 52,
+        "nombre": "Meowth",
+        "tipo": [
+            "Normal"
+        ],
+        "region": "Kanto",
+        "habilidades": [
+            "Recogida",
+            "Experto"
+        ],
+        "evoluciona_a": "Persian",
+        "altura_m": 0.4,
+        "peso_kg": 4.2,
+        "descripcion": "Adora las monedas brillantes y se enfurece si alguien intenta quitárselas."
+    },
+    {
+        "id": 133,
+        "nombre": "Eevee",
+        "tipo": [
+            "Normal"
+        ],
+        "region": "Kanto",
+        "habilidades": [
+            "Fuga",
+            "Adaptable"
+        ],
+        "evoluciona_a": [
+            "Vaporeon",
+            "Jolteon",
+            "Flareon",
+            "Espeon",
+            "Umbreon",
+            "Leafeon",
+            "Glaceon",
+            "Sylveon"
+        ],
+        "altura_m": 0.3,
+        "peso_kg": 6.5,
+        "descripcion": "Su código genético inestable le permite evolucionar de muchas formas diferentes."
+    },
+    {
+        "id": 150,
+        "nombre": "Mewtwo",
+        "tipo": [
+            "Psíquico"
+        ],
+        "region": "Kanto",
+        "habilidades": [
+            "Presión",
+            "Impasible"
+        ],
+        "evoluciona_a": null,
+        "altura_m": 2.0,
+        "peso_kg": 122.0,
+        "descripcion": "Creado a partir del ADN de Mew, es un Pokémon de fuerza psíquica descomunal."
+    },
+    {
+        "id": 152,
+        "nombre": "Chikorita",
+        "tipo": [
+            "Planta"
+        ],
+        "region": "Johto",
+        "habilidades": [
+            "Espesura",
+            "Defensa Hoja"
+        ],
+        "evoluciona_a": "Bayleef",
+        "altura_m": 0.9,
+        "peso_kg": 6.4,
+        "descripcion": "Agita su hoja para esparcir un dulce aroma que calma los ánimos de los demás."
+    },
+    {
+        "id": 155,
+        "nombre": "Cyndaquil",
+        "tipo": [
+            "Fuego"
+        ],
+        "region": "Johto",
+        "habilidades": [
+            "Mar Llamas",
+            "Absorbe Fuego"
+        ],
+        "evoluciona_a": "Quilava",
+        "altura_m": 0.5,
+        "peso_kg": 7.9,
+        "descripcion": "Cuando se siente amenazado, lanza llamas desde su espalda para protegerse."
+    },
+    {
+        "id": 158,
+        "nombre": "Totodile",
+        "tipo": [
+            "Agua"
+        ],
+        "region": "Johto",
+        "habilidades": [
+            "Torrente",
+            "Potencia Bruta"
+        ],
+        "evoluciona_a": "Croconaw",
+        "altura_m": 0.6,
+        "peso_kg": 9.5,
+        "descripcion": "Muerde todo lo que se mueve sin pensar, pero no siempre mide su fuerza."
+    },
+    {
+        "id": 252,
+        "nombre": "Treecko",
+        "tipo": [
+            "Planta"
+        ],
+        "region": "Hoenn",
+        "habilidades": [
+            "Espesura",
+            "Liviano"
+        ],
+        "evoluciona_a": "Grovyle",
+        "altura_m": 0.5,
+        "peso_kg": 5.0,
+        "descripcion": "Es tranquilo y confiado. Puede escalar superficies verticales con facilidad."
+    },
+    {
+        "id": 255,
+        "nombre": "Torchic",
+        "tipo": [
+            "Fuego"
+        ],
+        "region": "Hoenn",
+        "habilidades": [
+            "Mar Llamas",
+            "Impulso"
+        ],
+        "evoluciona_a": "Combusken",
+        "altura_m": 0.4,
+        "peso_kg": 2.5,
+        "descripcion": "Guarda una pequeña llama en su interior que nunca se apaga."
+    },
+    {
+        "id": 258,
+        "nombre": "Mudkip",
+        "tipo": [
+            "Agua"
+        ],
+        "region": "Hoenn",
+        "habilidades": [
+            "Torrente",
+            "Humedad"
+        ],
+        "evoluciona_a": "Marshtomp",
+        "altura_m": 0.4,
+        "peso_kg": 7.6,
+        "descripcion": "Utiliza sus aletas para detectar los movimientos en el agua y el terreno."
+    },
+    {
+        "id": 387,
+        "nombre": "Turtwig",
+        "tipo": [
+            "Planta"
+        ],
+        "region": "Sinnoh",
+        "habilidades": [
+            "Espesura",
+            "Caparazón"
+        ],
+        "evoluciona_a": "Grotle",
+        "altura_m": 0.4,
+        "peso_kg": 10.2,
+        "descripcion": "El caparazón de su espalda está hecho de tierra. Bebe agua para mantenerlo duro."
+    }
+]
